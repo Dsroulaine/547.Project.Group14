@@ -1,0 +1,151 @@
+scan_id,created_at,model,latency_ms,confidence,field,predicted,actual,correct,abs_error
+54,2026-12-04 18:01:09,claude-sonnet-5-5,4116,93,vendor,Meridian Wireless,Meridian Wireless,1,
+54,2026-12-04 18:01:09,claude-sonnet-5-5,4116,93,amount,98.76,98.76,1,0
+54,2026-12-04 18:01:09,claude-sonnet-5-5,4116,93,date,2026-03-03,2026-03-03,1,
+54,2026-12-04 18:01:09,claude-sonnet-5-5,4116,93,category,office,office,1,
+54,2026-12-04 18:01:09,claude-sonnet-5-5,4116,93,deductible,true,true,1,
+53,2026-12-04 18:01:05,claude-sonnet-5-5,5993,85,vendor,Riverbend Waste Services,riverbend waste services,1,
+53,2026-12-04 18:01:05,claude-sonnet-5-5,5993,85,amount,85.96,85.96,1,0
+53,2026-12-04 18:01:05,claude-sonnet-5-5,5993,85,date,2026-07-28,2026-07-28,1,
+53,2026-12-04 18:01:05,claude-sonnet-5-5,5993,85,category,other,other,1,
+53,2026-12-04 18:01:05,claude-sonnet-5-5,5993,85,deductible,true,true,1,
+52,2026-12-04 18:00:59,claude-sonnet-5-5,3445,90,vendor,Buckeye Natural Gas Co.,buckeye natural gas co,1,
+52,2026-12-04 18:00:59,claude-sonnet-5-5,3445,90,amount,189.79,189.79,1,0
+52,2026-12-04 18:00:59,claude-sonnet-5-5,3445,90,date,2026-09-25,2026-09-25,1,
+52,2026-12-04 18:00:59,claude-sonnet-5-5,3445,90,category,other,other,1,
+52,2026-12-04 18:00:59,claude-sonnet-5-5,3445,90,deductible,false,false,1,
+51,2026-12-04 18:00:55,claude-sonnet-5-5,5011,0,vendor,Tri-County Water Authority,tri-county water authority,1,
+51,2026-12-04 18:00:55,claude-sonnet-5-5,5011,0,amount,95.15,95.15,1,0
+51,2026-12-04 18:00:55,claude-sonnet-5-5,5011,0,date,2026-06-16,2026-06-16,1,
+51,2026-12-04 18:00:55,claude-sonnet-5-5,5011,0,category,other,other,1,
+51,2026-12-04 18:00:55,claude-sonnet-5-5,5011,0,deductible,false,false,1,
+50,2026-12-04 18:00:50,claude-sonnet-5-5,1979,90,vendor,Clearwave Fiber Internet,clearwave fiber internet,1,
+50,2026-12-04 18:00:50,claude-sonnet-5-5,1979,90,amount,134.19,134.19,1,0
+50,2026-12-04 18:00:50,claude-sonnet-5-5,1979,90,date,2026-05-17,2026-05-17,1,
+50,2026-12-04 18:00:50,claude-sonnet-5-5,1979,90,category,other,other,1,
+50,2026-12-04 18:00:50,claude-sonnet-5-5,1979,90,deductible,true,true,1,
+49,2026-12-04 18:00:48,claude-sonnet-5-5,4355,90,vendor,Meridian Wireless,meridian wireless,1,
+49,2026-12-04 18:00:48,claude-sonnet-5-5,4355,90,amount,85.02,85.02,1,0
+49,2026-12-04 18:00:48,claude-sonnet-5-5,4355,90,date,2026-05-11,2026-05-11,1,
+49,2026-12-04 18:00:48,claude-sonnet-5-5,4355,90,category,office,office,1,
+49,2026-12-04 18:00:48,claude-sonnet-5-5,4355,90,deductible,true,true,1,
+48,2026-12-04 18:00:43,claude-sonnet-5-5,4076,0,vendor,∅,buckeye natural gas co,0,
+48,2026-12-04 18:00:43,claude-sonnet-5-5,4076,0,amount,∅,105.30,0,
+48,2026-12-04 18:00:43,claude-sonnet-5-5,4076,0,date,∅,2026-10-09,0,
+48,2026-12-04 18:00:43,claude-sonnet-5-5,4076,0,category,other,other,1,
+48,2026-12-04 18:00:43,claude-sonnet-5-5,4076,0,deductible,false,false,1,
+47,2026-12-04 18:00:39,claude-sonnet-5-5,4147,90,vendor,Buckeye Natural Gas Co.,buckeye natural gas co,1,
+47,2026-12-04 18:00:39,claude-sonnet-5-5,4147,90,amount,165.48,165.48,1,0
+47,2026-12-04 18:00:39,claude-sonnet-5-5,4147,90,date,2026-07-19,2026-07-19,1,
+47,2026-12-04 18:00:39,claude-sonnet-5-5,4147,90,category,other,other,1,
+47,2026-12-04 18:00:39,claude-sonnet-5-5,4147,90,deductible,false,false,1,
+46,2026-12-04 18:00:35,claude-sonnet-5-5,4368,85,vendor,Riverbend Waste Services,riverbend waste services,1,
+46,2026-12-04 18:00:35,claude-sonnet-5-5,4368,85,amount,67.37,67.37,1,0
+46,2026-12-04 18:00:35,claude-sonnet-5-5,4368,85,date,2026-03-02,2026-03-02,1,
+46,2026-12-04 18:00:35,claude-sonnet-5-5,4368,85,category,other,other,1,
+46,2026-12-04 18:00:35,claude-sonnet-5-5,4368,85,deductible,true,true,1,
+45,2026-12-04 18:00:30,claude-sonnet-5-5,7704,0,vendor,Meridian Wireless,meridian wirless,1,
+45,2026-12-04 18:00:30,claude-sonnet-5-5,7704,0,amount,105.26,105.26,1,0
+45,2026-12-04 18:00:30,claude-sonnet-5-5,7704,0,date,2026-02-12,2026-02-12,1,
+45,2026-12-04 18:00:30,claude-sonnet-5-5,7704,0,category,office,office,1,
+45,2026-12-04 18:00:30,claude-sonnet-5-5,7704,0,deductible,true,true,1,
+44,2026-12-04 18:00:22,claude-sonnet-5-5,2716,95,vendor,Elmstead Properties Inc.,elmstead properties inc,1,
+44,2026-12-04 18:00:22,claude-sonnet-5-5,2716,95,amount,2245.00,2245.00,1,0
+44,2026-12-04 18:00:22,claude-sonnet-5-5,2716,95,date,2026-09-07,2026-09-07,1,
+44,2026-12-04 18:00:22,claude-sonnet-5-5,2716,95,category,other,other,1,
+44,2026-12-04 18:00:22,claude-sonnet-5-5,2716,95,deductible,true,true,1,
+43,2026-12-04 18:00:20,claude-sonnet-5-5,2552,90,vendor,Lakeside Commons LLC,lakeside commons llc,1,
+43,2026-12-04 18:00:20,claude-sonnet-5-5,2552,90,amount,2675.00,2675.00,1,0
+43,2026-12-04 18:00:20,claude-sonnet-5-5,2552,90,date,2026-07-06,2026-07-06,1,
+43,2026-12-04 18:00:20,claude-sonnet-5-5,2552,90,category,other,other,1,
+43,2026-12-04 18:00:20,claude-sonnet-5-5,2552,90,deductible,true,true,1,
+42,2026-12-04 18:00:17,claude-sonnet-5-5,1923,90,vendor,Elmstead Properties Inc.,elmstead properties inc,1,
+42,2026-12-04 18:00:17,claude-sonnet-5-5,1923,90,amount,3634.00,3634.00,1,0
+42,2026-12-04 18:00:17,claude-sonnet-5-5,1923,90,date,2026-01-05,2026-01-05,1,
+42,2026-12-04 18:00:17,claude-sonnet-5-5,1923,90,category,other,other,1,
+42,2026-12-04 18:00:17,claude-sonnet-5-5,1923,90,deductible,true,true,1,
+41,2026-12-04 18:00:15,claude-sonnet-5-5,5699,95,vendor,Granite Point Realty,granite point realty,1,
+41,2026-12-04 18:00:15,claude-sonnet-5-5,5699,95,amount,360.00,360.00,1,0
+41,2026-12-04 18:00:15,claude-sonnet-5-5,5699,95,date,2026-03-06,2026-03-06,1,
+41,2026-12-04 18:00:15,claude-sonnet-5-5,5699,95,category,office,office,1,
+41,2026-12-04 18:00:15,claude-sonnet-5-5,5699,95,deductible,true,true,1,
+40,2026-12-04 18:00:09,claude-sonnet-5-5,2851,70,vendor,Willowbrook Office Suites,willowbrook office suites,1,
+40,2026-12-04 18:00:09,claude-sonnet-5-5,2851,70,amount,2285.00,2285.00,1,0
+40,2026-12-04 18:00:09,claude-sonnet-5-5,2851,70,date,2020-02-02,2026-02-02,0,
+40,2026-12-04 18:00:09,claude-sonnet-5-5,2851,70,category,office,office,1,
+40,2026-12-04 18:00:09,claude-sonnet-5-5,2851,70,deductible,true,true,1,
+39,2026-12-04 18:00:06,claude-sonnet-5-5,1899,88,vendor,Elmstead Properties Inc.,elmstead properties inc,1,
+39,2026-12-04 18:00:06,claude-sonnet-5-5,1899,88,amount,140.00,140.00,1,0
+39,2026-12-04 18:00:06,claude-sonnet-5-5,1899,88,date,2026-04-24,2026-04-24,1,
+39,2026-12-04 18:00:06,claude-sonnet-5-5,1899,88,category,other,other,1,
+39,2026-12-04 18:00:06,claude-sonnet-5-5,1899,88,deductible,true,true,1,
+38,2026-12-04 18:00:04,claude-sonnet-5-5,4684,95,vendor,Lakeside Commons LLC,lakeside commons llc,1,
+38,2026-12-04 18:00:04,claude-sonnet-5-5,4684,95,amount,2928.00,2928.00,1,0
+38,2026-12-04 18:00:04,claude-sonnet-5-5,4684,95,date,2026-08-28,2026-08-28,1,
+38,2026-12-04 18:00:04,claude-sonnet-5-5,4684,95,category,other,other,1,
+38,2026-12-04 18:00:04,claude-sonnet-5-5,4684,95,deductible,true,true,1,
+37,2026-12-04 17:59:59,claude-sonnet-5-5,2801,97,vendor,Willowbrook Office Suites,willowbrook office suites,1,
+37,2026-12-04 17:59:59,claude-sonnet-5-5,2801,97,amount,1374.00,1374.00,1,0
+37,2026-12-04 17:59:59,claude-sonnet-5-5,2801,97,date,2026-06-23,2026-06-23,1,
+37,2026-12-04 17:59:59,claude-sonnet-5-5,2801,97,category,office,office,1,
+37,2026-12-04 17:59:59,claude-sonnet-5-5,2801,97,deductible,true,true,1,
+36,2026-12-04 17:59:56,claude-sonnet-5-5,2396,88,vendor,Crestmoor Property Management,crestmoor property management,1,
+36,2026-12-04 17:59:56,claude-sonnet-5-5,2396,88,amount,2165.00,2165.00,1,0
+36,2026-12-04 17:59:56,claude-sonnet-5-5,2396,88,date,2026-03-16,2026-03-16,1,
+36,2026-12-04 17:59:56,claude-sonnet-5-5,2396,88,category,other,other,1,
+36,2026-12-04 17:59:56,claude-sonnet-5-5,2396,88,deductible,true,true,1,
+35,2026-12-04 17:59:54,claude-sonnet-5-5,5713,96,vendor,Crestmoor Property Management,crestmoor property management,1,
+35,2026-12-04 17:59:54,claude-sonnet-5-5,5713,96,amount,2116.00,2116.00,1,0
+35,2026-12-04 17:59:54,claude-sonnet-5-5,5713,96,date,2026-06-29,2026-06-29,1,
+35,2026-12-04 17:59:54,claude-sonnet-5-5,5713,96,category,other,other,1,
+35,2026-12-04 17:59:54,claude-sonnet-5-5,5713,96,deductible,true,true,1,
+34,2026-12-04 17:59:48,claude-sonnet-5-5,4353,88,vendor,Fairview Legal Services,fairview legal services,1,
+34,2026-12-04 17:59:48,claude-sonnet-5-5,4353,88,amount,1810.00,1810.00,1,0
+34,2026-12-04 17:59:48,claude-sonnet-5-5,4353,88,date,2026-10-16,2026-10-16,1,
+34,2026-12-04 17:59:48,claude-sonnet-5-5,4353,88,category,other,other,1,
+34,2026-12-04 17:59:48,claude-sonnet-5-5,4353,88,deductible,true,true,1,
+33,2026-12-04 17:59:43,claude-sonnet-5-5,1893,80,vendor,CleanSweep Commercial Janitorial,cleansweep commercial janitorial,1,
+33,2026-12-04 17:59:43,claude-sonnet-5-5,1893,80,amount,977.00,977.00,1,0
+33,2026-12-04 17:59:43,claude-sonnet-5-5,1893,80,date,2026-11-05,2026-11-05,1,
+33,2026-12-04 17:59:43,claude-sonnet-5-5,1893,80,category,office,office,1,
+33,2026-12-04 17:59:43,claude-sonnet-5-5,1893,80,deductible,true,true,1,
+32,2026-12-04 17:59:41,claude-sonnet-5-5,2929,93,vendor,Fairview Legal Services,fairview legal services,1,
+32,2026-12-04 17:59:41,claude-sonnet-5-5,2929,93,amount,1154.25,1154.25,1,0
+32,2026-12-04 17:59:41,claude-sonnet-5-5,2929,93,date,2026-09-10,2026-09-10,1,
+32,2026-12-04 17:59:41,claude-sonnet-5-5,2929,93,category,other,other,1,
+32,2026-12-04 17:59:41,claude-sonnet-5-5,2929,93,deductible,true,true,1,
+31,2026-12-04 17:59:38,claude-sonnet-5-5,3160,93,vendor,Fairview Legal Services,fairview legal services,1,
+31,2026-12-04 17:59:38,claude-sonnet-5-5,3160,93,amount,948.10,948.10,1,0
+31,2026-12-04 17:59:38,claude-sonnet-5-5,3160,93,date,2026-02-24,2026-02-24,1,
+31,2026-12-04 17:59:38,claude-sonnet-5-5,3160,93,category,other,other,1,
+31,2026-12-04 17:59:38,claude-sonnet-5-5,3160,93,deductible,true,true,1,
+30,2026-12-04 17:59:35,claude-sonnet-5-5,7096,85,vendor,Northstar Web Design,northstar web design,1,
+30,2026-12-04 17:59:35,claude-sonnet-5-5,7096,85,amount,800.00,800.00,1,0
+30,2026-12-04 17:59:35,claude-sonnet-5-5,7096,85,date,2026-05-09,2026-05-09,1,
+30,2026-12-04 17:59:35,claude-sonnet-5-5,7096,85,category,other,software,0,
+30,2026-12-04 17:59:35,claude-sonnet-5-5,7096,85,deductible,true,true,1,
+29,2026-12-04 17:59:28,claude-sonnet-5-5,1905,93,vendor,Fairview Legal Services,fairview legal services,1,
+29,2026-12-04 17:59:28,claude-sonnet-5-5,1905,93,amount,766.00,766.00,1,0
+29,2026-12-04 17:59:28,claude-sonnet-5-5,1905,93,date,2026-02-09,2026-02-09,1,
+29,2026-12-04 17:59:28,claude-sonnet-5-5,1905,93,category,other,other,1,
+29,2026-12-04 17:59:28,claude-sonnet-5-5,1905,93,deductible,true,true,1,
+28,2026-12-04 17:59:26,claude-sonnet-5-5,5952,0,vendor,Apex IT Consulting,apex IT consulting,1,
+28,2026-12-04 17:59:26,claude-sonnet-5-5,5952,0,amount,1246.00,1246.00,1,0
+28,2026-12-04 17:59:26,claude-sonnet-5-5,5952,0,date,2026-03-30,2026-03-30,1,
+28,2026-12-04 17:59:26,claude-sonnet-5-5,5952,0,category,other,software,0,
+28,2026-12-04 17:59:26,claude-sonnet-5-5,5952,0,deductible,true,true,1,
+27,2026-12-04 17:59:20,claude-sonnet-5-5,5959,0,vendor,Northstar Web Design,northstar web design,1,
+27,2026-12-04 17:59:20,claude-sonnet-5-5,5959,0,amount,658.00,658.00,1,0
+27,2026-12-04 17:59:20,claude-sonnet-5-5,5959,0,date,2026-04-25,2026-04-25,1,
+27,2026-12-04 17:59:20,claude-sonnet-5-5,5959,0,category,other,software,0,
+27,2026-12-04 17:59:20,claude-sonnet-5-5,5959,0,deductible,true,true,1,
+26,2026-12-04 17:59:14,claude-sonnet-5-5,2569,93,vendor,Swift Courier Logistics,swift courier logistics,1,
+26,2026-12-04 17:59:14,claude-sonnet-5-5,2569,93,amount,50.00,50.00,1,0
+26,2026-12-04 17:59:14,claude-sonnet-5-5,2569,93,date,2026-05-09,2026-05-09,1,
+26,2026-12-04 17:59:14,claude-sonnet-5-5,2569,93,category,travel,travel,1,
+26,2026-12-04 17:59:14,claude-sonnet-5-5,2569,93,deductible,true,true,1,
+6,2026-12-04 17:58:02,claude-sonnet-5-5,3219,93,vendor,Summit Business Machines,summit business machines,1,
+6,2026-12-04 17:58:02,claude-sonnet-5-5,3219,93,amount,1710.76,1710.76,1,0
+6,2026-12-04 17:58:02,claude-sonnet-5-5,3219,93,date,2026-01-12,2026-01-12,1,
+6,2026-12-04 17:58:02,claude-sonnet-5-5,3219,93,category,equipment,equipment,1,
+6,2026-12-04 17:58:02,claude-sonnet-5-5,3219,93,deductible,true,true,1,
